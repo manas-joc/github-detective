@@ -1,0 +1,95 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    text-align: center;
+    padding: 50px;
+}
+
+.container {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* This is where the profile will appear */
+#profile-card {
+    margin-top: 20px;
+    text-align: left;
+    display: none; /* Hidden by default */
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 15px;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.username {
+    color: gray;
+    margin: 5px 0;
+}
+
+.bio {
+    clear: both;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.error {
+    color: red;
+    display: none;
+}
+
+
+body.dark-mode {
+    background-color: #141d2f; 
+    color: white;
+}
+
+
+body.dark-mode .container {
+    background-color: #1e2a47; 
+    box-shadow: none;
+}
+
+
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode p {
+    color: white;
+}
+
+
+body.dark-mode .username, 
+body.dark-mode .bio {
+    color: #dbdbdb; 
+}

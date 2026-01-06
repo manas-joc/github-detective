@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Detective</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <button id="mode-btn" style="float: right; background: #333;">🌙</button>
+    
+    <div class="container">
+        <h2>GitHub Detective 🔍</h2>
+        
+        <input type="text" id="search-input" placeholder="Enter GitHub username...">
+        <button id="search-btn">Search</button>
+
+        <p id="error-msg" class="error">User not found!</p>
+
+        <div id="profile-card">
+            <img id="user-avatar" class="avatar" src="" alt="User Avatar">
+            <h3 id="user-name" class="name">Name</h3>
+            <p id="user-login" class="username">@username</p>
+            <p id="user-bio" class="bio">Bio goes here...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
